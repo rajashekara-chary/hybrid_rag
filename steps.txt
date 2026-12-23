@@ -1,0 +1,13 @@
+pip install uv
+
+uv init
+
+create venv -> uv venv --python 3.12
+
+activate -> through copy path
+
+uv pip install -r requirements.txt  --> for requirents install
+
+# note - here environment name will be folder name if we dont specify any name
+
+run build.py file --> python build.py
